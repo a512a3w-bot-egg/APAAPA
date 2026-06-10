@@ -1,0 +1,719 @@
+/* 寬度 */
+.w100,
+.flex-100 {
+    flex: 0 0 100%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 100%;
+    /*寬度：100%*/
+}
+
+.w-90,
+.flex-90 {
+    flex: 0 0 90%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 90%;
+    /*寬度：90%*/
+}
+
+.w-80,
+.flex-80 {
+    flex: 0 0 80%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 80%;
+    /*寬度：80%*/
+}
+
+.w-70,
+.flex-70 {
+    flex: 0 0 70%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 70%;
+    /*寬度：100%*/
+}
+
+.w-60,
+.flex-60 {
+    flex: 0 0 60%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 60%;
+    /*寬度：60%*/
+}
+
+.w-50,
+.flex-50 {
+    flex: 0 0 50%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 50%;
+    /*寬度：50%*/
+}
+
+.w-40,
+.flex-40 {
+    flex: 0 0 40%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 40%;
+    /*寬度：40%*/
+}
+
+.w-33,
+.flex-33 {
+    width: 33.33%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    flex: 0 0 33.33%;
+    /*寬度：33.33%*/
+}
+
+.w-30,
+.flex-30 {
+    flex: 0 0 30%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 30%;
+    /*寬度：30%*/
+}
+
+.w-25,
+.flex-25 {
+    flex: 0 0 25%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 25%;
+    /*寬度：25%*/
+}
+
+.w-20,
+.flex-20 {
+    flex: 0 0 20%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 20%;
+    /*寬度：20%*/
+}
+
+.w-15,
+.flex-15 {
+    flex: 0 0 15%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 15%;
+    /*寬度：15%*/
+}
+
+.w-10,
+.flex-10 {
+    flex: 0 0 10%;
+    /*flex-grow:擴增、flex-shrink:縮小、flex-basis:基數*/
+    width: 10%;
+    /*寬度：10%*/
+}
+
+[class^="w-"] {
+    float: left;
+    /*向左飄浮*/
+}
+
+/*高度*/
+.h-100vh {
+    height: 100vh;
+}
+
+.h-100 {
+    height: 100%
+}
+
+/* 內距 */
+.p-05 {
+    padding: 0.5rem;
+    /*內距*/
+}
+
+.p-1 {
+    padding: 1rem;
+    /*內距*/
+}
+
+.p-2 {
+    padding: 2rem;
+    /*內距*/
+}
+
+.p-3 {
+    padding: 3rem;
+    /*內距*/
+}
+
+.p-4 {
+    padding: 4rem;
+    /*內距*/
+}
+
+.px-05 {
+    padding-left: 0.5rem;
+    /*左內邊距*/
+    padding-right: 0.5rem;
+    /*右內邊距*/
+}
+
+.px-1 {
+    padding-left: 1rem;
+    /*左內邊距*/
+    padding-right: 1rem;
+    /*右內邊距*/
+}
+
+
+.px-2 {
+    padding-left: 2rem;
+    /*左內邊距*/
+    padding-right: 2rem;
+    /*右內邊距*/
+}
+
+
+.px-3 {
+    padding-left: 3rem;
+    /*左內邊距*/
+    padding-right: 3rem;
+    /*右內邊距*/
+}
+
+
+.py-05 {
+    padding-top: 0.5rem;
+    /*頂部內距*/
+    padding-bottom: 0.5rem;
+    /*底部內距*/
+}
+
+
+.py-1 {
+    padding-top: 1rem;
+    /*頂部內距*/
+    padding-bottom: 1rem;
+    /*底部內距*/
+}
+
+.py-2 {
+    padding-top: 2rem;
+    /*頂部內距*/
+    padding-bottom: 2rem;
+    /*底部內距*/
+}
+
+.py-3 {
+    padding-top: 3rem;
+    /*頂部內距*/
+    padding-bottom: 3rem;
+    /*底部內距*/
+}
+
+.py-4 {
+    padding-top: 4rem;
+    /*頂部內距*/
+    padding-bottom: 4rem;
+    /*底部內距*/
+}
+
+.py-5 {
+    padding-top: 5rem;
+    /*頂部內距*/
+    padding-bottom: 5rem;
+    /*底部內距*/
+}
+
+.py-6 {
+    padding-top: 6rem;
+    /*頂部內距*/
+    padding-bottom: 6rem;
+    /*底部內距*/
+}
+
+.py-8 {
+    padding-top: 10rem;
+    /*頂部內距*/
+    padding-bottom: 8rem;
+    /*底部內距*/
+}
+.pt-10 {
+    padding-top: 15rem;
+    /*頂部內距*/
+   
+}
+
+.pt-05 {
+    padding-top: 0.5rem;
+    /*頂部內距*/
+}
+
+.pt-1 {
+    padding-top: 1rem;
+    /*頂部內距*/
+}
+
+.pt-2 {
+    padding-top: 2rem;
+    /*頂部內距*/
+}
+
+.pt-3 {
+    padding-top: 3rem;
+    /*頂部內距*/
+}
+
+.pt-4 {
+    padding-top: 4rem;
+    /*頂部內距*/
+}
+
+.pt-5 {
+    padding-top: 5rem;
+    /*頂部內距*/
+}
+
+.pr-05 {
+    padding-right: 0.5rem;
+    /*右內邊距*/
+
+}
+
+.pr-1 {
+    padding-right: 1rem;
+    /*右內邊距*/
+
+}
+
+.pr-2 {
+    padding-right: 2rem;
+    /*右內邊距*/
+
+}
+
+.pr-3 {
+    padding-right: 3rem;
+    /*右內邊距*/
+
+}
+
+.pb-05 {
+    padding-bottom: 0.5rem;
+    /*底部內距*/
+}
+
+.pb-1 {
+    padding-bottom: 1rem;
+    /*底部內距*/
+}
+
+.pb-2 {
+    padding-bottom: 2rem;
+    /*底部內距*/
+}
+
+.pb-3 {
+    padding-bottom: 3rem;
+    /*底部內距*/
+}
+.pb-4 {
+    padding-bottom: 4rem;
+    /*底部內距*/
+}
+
+.pb-5 {
+    padding-bottom: 5rem;
+    /*底部內距*/
+}
+
+.pl-05 {
+    padding-left: 0.5rem;
+    /*左內邊距*/
+}
+
+.pl-1 {
+    padding-left: 1rem;
+    /*左內邊距*/
+}
+
+.pl-2 {
+    padding-left: 2rem;
+    /*左內邊距*/
+}
+
+.pl-3 {
+    padding-left: 3rem;
+    /*左內邊距*/
+}
+
+/* 外距 */
+.m-auto {
+    margin: auto;
+    /*邊距：自動*/
+}
+
+.mx-auto {
+    margin-left: auto;
+    /*左邊距：自動*/
+    margin-right: auto;
+    /*右邊距：自動*/
+}
+
+.ml-auto {
+    margin-left: auto;
+    /*左邊距：自動*/
+}
+
+.mr-auto {
+    margin-right: auto;
+    /*右邊距：自動*/
+}
+
+.m-05 {
+    margin: 0.5rem;
+    /*外距*/
+}
+
+.m-1 {
+    margin: 1rem;
+    /*外距*/
+}
+
+.m-2 {
+    margin: 2rem;
+    /*外距*/
+}
+
+.m-3 {
+    margin: 3rem;
+    /*外距*/
+}
+
+.mx-05 {
+    margin-left: 0.5rem;
+    /*左邊距：0.5rem*/
+    margin-right: 0.5rem;
+    /*右邊距：0.5rem*/
+}
+
+.mx-1 {
+    margin-left: 1rem;
+    /*左邊距：1rem*/
+    margin-right: 1rem;
+    /*右邊距：1rem*/
+}
+
+.mx-2 {
+    margin-left: 2rem;
+    /*左邊距：2rem*/
+    margin-right: 2rem;
+    /*右邊距：2rem*/
+}
+
+.mx-3 {
+    margin-left: 3rem;
+    /*左邊距：3rem*/
+    margin-right: 3rem;
+    /*右邊距：3rem*/
+}
+
+.my-05 {
+    margin-top: 0.5rem;
+    /*上邊距：0.5rem*/
+    margin-bottom: 0.5rem;
+    /*下邊距：0.5rem*/
+}
+
+.my-1 {
+    margin-top: 1rem;
+    /*上邊距：1rem*/
+    margin-bottom: 1rem;
+    /*下邊距：1rem*/
+}
+
+.my-2 {
+    margin-top: 2rem;
+    /*上邊距：2rem*/
+    margin-bottom: 2rem;
+    /*下邊距：2rem*/
+}
+
+.my-3 {
+    margin-top: 3rem;
+    /*上邊距：3rem*/
+    margin-bottom: 3rem;
+    /*下邊距：3rem*/
+}
+
+.mt-05 {
+    margin-top: 0.5rem;
+    /*上邊距：0.5rem*/
+}
+
+.mt-1 {
+    margin-top: 1rem;
+    /*上邊距：1rem*/
+}
+
+.mt-2 {
+    margin-top: 2rem;
+    /*上邊距：2rem*/
+}
+
+.mt-3 {
+    margin-top: 3rem;
+    /*上邊距：3rem*/
+}
+
+.mt-4 {
+    margin-top: 4rem;
+    /*上邊距：4rem*/
+}
+
+.mt-5 {
+    margin-top: 5rem;
+    /*上邊距：5rem*/
+}
+
+.mr-05 {
+    margin-right: 0.5rem;
+    /*右邊距：0.5rem*/
+}
+
+.mr-1 {
+    margin-right: 1rem;
+    /*右邊距：1rem*/
+}
+
+.mr-2 {
+    margin-right: 2rem;
+    /*右邊距：2rem*/
+}
+
+.mr-3 {
+    margin-right: 3rem;
+    /*右邊距：3rem*/
+}
+
+.mb-05 {
+    margin-bottom: 0.5rem;
+    /*下邊距：0.5rem*/
+}
+
+.mb-1 {
+    margin-bottom: 1rem;
+    /*下邊距：1rem*/
+}
+
+.mb-2 {
+    margin-bottom: 2rem;
+    /*下邊距：2rem*/
+}
+
+.mb-14 {
+    margin-bottom: 1.4rem;
+    /*下邊距：1.4rem*/
+}
+
+.mb-3 {
+    margin-bottom: 3rem;
+    /*下邊距：3rem*/
+}
+
+.mb-4 {
+    margin-bottom: 4rem;
+    /*下邊距：4rem*/
+}
+
+.mb-5 {
+    margin-bottom: 5rem;
+    /*下邊距：5rem*/
+}
+
+.ml-05 {
+    margin-left: 0.5rem;
+    /*左邊距：0.5rem*/
+}
+
+.ml-1 {
+    margin-left: 1rem;
+    /*左邊距：1rem*/
+}
+
+.ml-2 {
+    margin-left: 2rem;
+    /*左邊距：2rem*/
+}
+
+.ml-3 {
+    margin-left: 3rem;
+    /*左邊距：3rem*/
+}
+
+.ml-4 {
+    margin-left: 4em;
+    /*左邊距：4rem*/
+}
+.ml-5 {
+    margin-left: 5em;
+    /*左邊距：5rem*/
+}
+
+/* 水平.置中對齊 */
+.ta-left {
+    text-align: left;
+    /*外部對齊：左對齊*/
+}
+
+.ta-right {
+    text-align: right;
+    /*文字對齊：右對齊*/
+}
+
+.ta-justify {
+    text-align: justify;
+    /*文字對齊：對齊*/
+}
+
+.ta-center {
+    text-align: center;
+    /*文字對齊：居中*/
+}
+
+/* 定位 */
+.ps-r {
+    position: relative;
+    /*位置：相對*/
+    /*相對*/
+}
+
+.ps-a {
+    position: absolute;
+    /*位置：絕對*/
+    /*絕對定位、未有相對relative的框架，則以body為相對框架*/
+}
+
+.ps-f {
+    position: fixed;
+    /*位置：固定*/
+    /*固定、以body為相對框架*/
+}
+
+.ps-s {
+    position: static;
+    /*位置：靜態*/
+    /*預設值*/
+}
+
+.ps-sy {
+    position: sticky;
+    /*位置: 黏性/
+    /*固定-依值*/
+}
+
+/* 顯示 */
+.d-none {
+    display: none;
+    /*顯示：無*/
+}
+
+.d-block {
+    display: block;
+    /*顯示：區塊*/
+    /*塊級元素-上下排*/
+}
+
+.d-inline {
+    display: inline;
+    /*顯示方式： 內嵌*/
+    /*行內元素-左右排、與float*/
+}
+
+.d-inline-block {
+    display: inline-block;
+    /*顯示：內聯區塊*/
+    /*與float(浮動)相像*/
+}
+
+/*  (html標籤)table>tr>td*4 表格>列>儲存格*4 */
+.d-table {
+    display: table;
+    /*顯示：表*/
+    table-layout: fixed;
+    /*表格佈局：固定*/
+    border-collapse: collapse;
+}
+
+.d-table-row {
+    display: table-row;
+    /*顯示：表格行*/
+}
+
+.d-table-cell {
+    display: table-cell;
+    /*顯示：表格儲存格*/
+    /*此屬性可垂直對齊*/
+}
+
+.d-flex {
+    display: flex;
+    /*顯示： 柔性*/
+    /*此屬性可垂直對齊*/
+}
+
+/*清除浮動*/
+.cf::before,
+.cf::after {
+    content: "";
+    /*內容*/
+    display: block;
+    /*顯示：區塊*/
+}
+
+.cf::after {
+    clear: both;
+    /*明確：兩者*/
+    /*清除浮動*/
+}
+
+/*浮動*/
+.f-left {
+    float: left;
+    /*向左飄浮*/
+}
+
+.f-right {
+    float: right;
+    /*浮動：右*/
+}
+
+.f-none {
+    float: none;
+    /*浮動：無*/
+}
+
+/*flex屬性預設值是"橫著排列"對齊 */
+.j-c-center {
+    justify-content: center;
+    /*水平對齊*/
+}
+
+.j-c-between {
+    justify-content: space-between;
+    /*均分間距*/
+}
+
+.a-it-c {
+    align-items: center;
+    /*垂直對齊*/
+}
+
+.j-c- {
+    justify-content: space-around;
+    /*均分間距-四周圍*/
+}
+
+/* flex相關屬性--------------------------------------- */
+.flex-row {
+    flex-direction: row;
+    /*方向:橫著排列 預設*/
+}
+
+.flex-column {
+    flex-direction: column;
+    /*flaticon 小圖標*/
+    /*方向:縱向*/
+}

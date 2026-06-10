@@ -1,0 +1,47 @@
+/* Coolors Exported Palette - https://coolors.co/087e8b-ff5a5f-3c3c3c-f5f5f5-c1839f */
+
+/* CSS HEX */
+--teal: #087e8bff;
+--bittersweet: #ff5a5fff;
+--onyx: #3c3c3cff;
+--white-smoke: #f5f5f5ff;
+--puce: #c1839fff;
+
+/* CSS HSL */
+--teal: hsla(186, 89%, 29%, 1);
+--bittersweet: hsla(358, 100%, 68%, 1);
+--onyx: hsla(0, 0%, 24%, 1);
+--white-smoke: hsla(0, 0%, 96%, 1);
+--puce: hsla(333, 33%, 64%, 1);
+
+/* SCSS HEX */
+$teal: #087e8bff;
+$bittersweet: #ff5a5fff;
+$onyx: #3c3c3cff;
+$white-smoke: #f5f5f5ff;
+$puce: #c1839fff;
+
+/* SCSS HSL */
+$teal: hsla(186, 89%, 29%, 1);
+$bittersweet: hsla(358, 100%, 68%, 1);
+$onyx: hsla(0, 0%, 24%, 1);
+$white-smoke: hsla(0, 0%, 96%, 1);
+$puce: hsla(333, 33%, 64%, 1);
+
+/* SCSS RGB */
+$teal: rgba(8, 126, 139, 1);
+$bittersweet: rgba(255, 90, 95, 1);
+$onyx: rgba(60, 60, 60, 1);
+$white-smoke: rgba(245, 245, 245, 1);
+$puce: rgba(193, 131, 159, 1);
+
+/* SCSS Gradient */
+$gradient-top: linear-gradient(0deg, #087e8bff, #ff5a5fff, #3c3c3cff, #f5f5f5ff, #c1839fff);
+$gradient-right: linear-gradient(90deg, #087e8bff, #ff5a5fff, #3c3c3cff, #f5f5f5ff, #c1839fff);
+$gradient-bottom: linear-gradient(180deg, #087e8bff, #ff5a5fff, #3c3c3cff, #f5f5f5ff, #c1839fff);
+$gradient-left: linear-gradient(270deg, #087e8bff, #ff5a5fff, #3c3c3cff, #f5f5f5ff, #c1839fff);
+$gradient-top-right: linear-gradient(45deg, #087e8bff, #ff5a5fff, #3c3c3cff, #f5f5f5ff, #c1839fff);
+$gradient-bottom-right: linear-gradient(135deg, #087e8bff, #ff5a5fff, #3c3c3cff, #f5f5f5ff, #c1839fff);
+$gradient-top-left: linear-gradient(225deg, #087e8bff, #ff5a5fff, #3c3c3cff, #f5f5f5ff, #c1839fff);
+$gradient-bottom-left: linear-gradient(315deg, #087e8bff, #ff5a5fff, #3c3c3cff, #f5f5f5ff, #c1839fff);
+$gradient-radial: radial-gradient(#087e8bff, #ff5a5fff, #3c3c3cff, #f5f5f5ff, #c1839fff);

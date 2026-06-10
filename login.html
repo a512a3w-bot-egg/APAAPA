@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-tw">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="服飾,男裝,女裝,換季,拍賣,配飾,襯衫,T恤,帽T,韓系,日系,小洋裝,LEKA服飾,LEKA">
+    <meta name="description" content="禮物">
+    <title>禮不禮會我</title>
+    <!-- for FB、Line、IG -->
+    <meta property="og:title" content="禮物">
+    <meta property="og:site_name" content="LEKA服飾">
+    <meta property="og:url" content="絕對路徑">
+    <meta property="og:image" content="絕對路徑">
+    <meta property="og:description" content="禮物">
+    <meta property="og:type" content="shop">
+    <!-- icon -->
+    <link rel="icon" href="images/icon.svg">
+    <!-- css -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="fonts/style.css">
+    <!-- 輪播圖 -->
+    <link rel="stylesheet" href="js/OwlCarousel2-2.3.4/dist/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="js/OwlCarousel2-2.3.4/dist/assets/owl.theme.default.min.css">
+    <!-- 進度條 -->
+    <link rel="stylesheet" href="js/LineProgressbar-master/jquery.lineProgressbar.css">
+    <!-- 燈箱效果 -->
+    <link rel="stylesheet" href="js/ui-main/dist/fancybox/fancybox.css">
+    <!-- 頁面動態 -->
+    <link rel="stylesheet" href="js/WOW-master/css/libs/animate.css">
+    <!-- RWD -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <!-- PWA -->
+    <meta name="theme-color" content="#ffffff">
+    <meta name="mobile-web-app-capable" content="yes">
+    <!-- Android / Chrome -->
+    <meta name="theme-color" content="#ffffff">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <!-- iOS -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="禮不禮會我">
+    <link rel="apple-touch-icon" href="images/logo.png">
+
+    <!-- 支援 Windows 裝置開始畫面圖示 -->
+    <meta name="msapplication-TileImage" content="imges/logo.png">
+    <meta name="msapplication-TileColor" content="#ffffff">
+
+    <!-- 指定 manifest 檔案 -->
+    <link rel="manifest" href="/gift/manifest.json">
+</head>
+
+<body class="">
+
+   <!-- 主選單 -->
+    <nav class="main-menu py-05  ps-sy bg-dark">
+        <div class="box ">
+            <div class="d-flex j-c-between a-it-c">
+                <!--商標-->
+                <h1 class="wow swing" data-wow-iteration="1">
+                    <a href="index.html" class="d-inline-block logo" title="回首頁">
+                        <img src="images/logo.png" alt="禮不禮會我" class="w-60">
+                    </a>
+                </h1>
+                <!--漢堡選單-->
+                <div class="rwd-menu d-none ">
+                    <span class="icon-list2 text-onyx"></span>
+                </div><!--rwd menu-->
+                <!-- 連結 -->
+                <div class="link-list">
+                    <!--手機選單 關閉icon-->
+                    <div class="rwd-close-icon d-none ">
+                        <span class="icon-cross "></span>
+                    </div><!--rwd-close-icon-->
+                    <!--選單-->
+                    <div class="menu bg-dark">
+                        <ul class="d-flex">
+                            <li class="px-1"><a class="text-dark" href="#" title="前往最新活動">最新活動</a> </li>
+                            <li class="px-1"><a class="text-dark" href="index.html#new-products" title="前往熱門商品">熱門商品</a>
+                            </li>
+                            <li class="px-1"><a class="text-dark" href="new.html" title="前往所有商品">所有商品</a></li>
+                            <li class="px-1"><a class="text-dark" href="login.html" title="前往會員登入">會員登入</a></li>
+                            <li class="px-1"><a class="text-dark" href="index.html#info" title="前往相關資訊">相關資訊</a>
+                            </li>
+                            <li class="px-1"><a class="text-dark" href="cart-list.html" title="前往購物車">購物車</a></li>
+                            <li class="px-1"><a class="text-dark" href="#" title="前往聯絡我們">聯絡我們</a></li>
+                        </ul>
+                    </div><!--menu-->
+                </div><!--link-list-->
+                <!--搜尋-->
+                <div class="search-icon">
+                    <a href="#" class="">
+                        <span class="icon-search"></span>
+                    </a>
+                </div><!--search-icon-->
+            </div><!--d-flex-->
+        </div><!--box-->
+    </nav>
+  
+    <!--搜尋表單-->
+    <div class="box ps-r" >
+        <div class="search-form ps-a d-flex px-3 py-1 j-c-between a-it-c bg-qwe">
+            <!--action="資料庫連結" method="get 出現在網址、post個資-->
+            <form action="#" class="w100 d-block" method="get" id="search">
+                <input type="search" class="d-block w-80 mx-auto py-05 px-1 ta-center" placeholder="請輸入商品名稱、訂單編號">
+
+            </form>
+            <!--關閉按鍵 icon-->
+            <div class="close-icon ps-a">
+                <span class="icon-cross"> </span>
+            </div><!--close-icon-->
+        </div><!--search-form-->
+    </div><!--box-->
+
+    <!-- 主要內容區 -->
+    <main class="bg-wen" style="overflow-x:hidden">
+        <!-- 會員登入 -->
+        <article id="about" class="py-3">
+            <div class="row-2">
+                <div class="">
+                    <!-- 左邊 -->
+                    <div class=" login-1 mt-1  ">
+                        <!--標題-->
+                        <div class="section-heading ta-center">
+                            <h2 class="mb-05 text-dark-purple ">會員登入</h2>
+                            <p class="pb-2">Member login</p>
+                        </div>
+                        <!-- 內容 -->
+                        <form action="" id="contact-form" method="post">
+                            <div class="ta-center ">
+                                <!-- 帳號 -->
+                                <div class=" mb-1 ">
+                                    <input type="account" class=" p-05 w-70" placeholder="帳號" required>
+                                </div>
+                                <!-- 密碼 -->
+                                <div class=" mb-1 ">
+                                    <input type="password" class=" p-05 w-70" placeholder="密碼" required>
+                                </div>
+                                <button type="submit" class="border py-1  text-dark w-60 mt-1">登入</button>
+                                <div class="form-check mb-2">
+                                    <input class="mt-1" type="checkbox" value="" id="">
+                                    <label class="login-ta-size "> 記住帳號</label>
+                                    <span class="px-05">|</span>
+                                    <a href="" class="login-ta-size">忘記密碼?</a>
+                                </div>
+                                <ul class="social-login w-70 mx-auto">
+                                    <li class="fb">
+                                        <a href="#" class="" target="_blank" title="使用Facebook登入">
+                                            <span class="icon-facebook text-fff">使用Facebook登入</span>
+                                        </a>
+                                    </li>
+                                    <li class="line">
+                                        <a href="#" class="" target="_blank" title="使用Line登入">
+                                            <span class="icon-line text-fff">使用Line登入</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class=" ">
+                    <!-- 右邊 -->
+                    <div class=" login-1  mt-1">
+                        <!--標題-->
+                        <div class="section-heading ta-center">
+                            <h2 class="mb-05 text-dark-purple ">立刻註冊</h2>
+                            <p class="pb-2">Register now</p>
+                        </div>
+                        <!-- 內容 -->
+                        <form action="" id="contact-form" method="post">
+                            <div class="ta-center">
+                                <!-- 電子郵件 -->
+                                <div class=" mb-1">
+                                    <input type="email" class=" p-05 w-70" placeholder="電子郵件" required>
+                                </div>
+                                <!-- 密碼-->
+                                <div class=" mb-1">
+                                    <input type="password" class=" p-05 w-70" placeholder="密碼" required>
+                                </div>
+                                <!-- 確認密碼 -->
+                                <div class=" mb-1">
+                                    <input type="Confirm" class=" p-05 w-70" placeholder="確認密碼" required>
+                                </div>
+                                <!-- 姓名 -->
+                                <div class=" mb-1">
+                                    <input type="text" class=" p-05 w-70" placeholder="姓名" required>
+                                </div>
+
+                                <!-- 手機號碼 -->
+                                <div class="  ">
+                                    <input type="tel" class=" p-05 w-70" placeholder="手機號碼" required>
+                                </div>
+                                <button type="submit" class="border py-1  text-dark w-60 mt-2 mb-14">加入會員</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="ps-r bg-img bg-overlay py-3" style="background-image: url(images/banner5.jpg);">
+        <div class="box">
+            <div class="row">
+                <!-- logo、social icon -->
+                <div class="flex-xl-33 flex-md-50 flex-100">
+                    <!-- 商標 -->
+                    <div class="footer-logo mb-2">
+                        <div class="wow zoomIn" data-wow-duration="1s" data-wow-offset="100">
+                            <div class="wow rubberBand" data-wow-delay="2000ms" data-wow-duration="1s">
+                                <div class="wow pulse animated" data-wow-delay="300ms" data-wow-iteration="infinite"
+                                    data-wow-duration="2s">
+                                    <a href="index.html" class="d-inline-block" title="回首頁">
+                                        <img src="images/logo.png" alt="禮不禮會我商標" class="w-70">
+                                    </a>
+                                </div><!--wow pulse animated-->
+                            </div><!--wow rubberBand-->
+                        </div><!--wow zoomIn-->
+                    </div><!--footer-logo-->
+                    <!-- 社群logo -->
+                    <ul class="social-link d-flex mb-1">
+                        <li class="fb mr-05">
+                            <a href="#" class="" target="_blank" title="前往FB專頁">
+                                <span class="icon-facebook"></span>
+                            </a>
+                        </li>
+                        <li class="ig mr-05">
+                            <a href="#" class="" target="_blank" title="前往instagram專頁">
+                                <span class="icon-instagram"></span>
+                            </a>
+                        </li>
+                        <li class="yt mr-05">
+                            <a href="#" class="" target="_blank" title="前往youtube專頁">
+                                <span class="icon-youtube"></span>
+                            </a>
+                        </li>
+                        <li class="line mr-05">
+                            <a href="#" class="" target="_blank" title="前往line專頁">
+                                <span class="icon-line"></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div><!--flex-xl-33-->
+                <!-- 連結 -->
+                <div class="flex-xl-33 flex-md-50 flex-100">
+                    <div class="footer-title mb-1 text-dark-2">連結</div>
+                    <nav class="footer-nav">
+                        <ul class="row">
+                            <li class="p-05 flex-50 "><a class="text-onyx" href="index.html#aaa" title="前往填寫表單">填寫表單</a>
+                            </li>
+                            <li class="p-05 flex-50"><a class="text-onyx" href="new.html" title="前往所有商品">所有商品</a>
+                            </li>
+                            <li class="p-05 flex-50"><a class="text-onyx" href="index.html#new-products"
+                                    title="前往熱門商品">熱門商品</a>
+                            </li>
+
+                            <li class="p-05 flex-50"><a class="text-onyx" href="login.html" title="前往會員登入">會員登入</a>
+                            </li>
+                            <li class="p-05 flex-50"><a class="text-onyx" href="index.html#info" title="前往相關資訊">相關資訊</a>
+                            </li>
+                            <li class="p-05 flex-50"><a class="text-onyx" href="cart-list.html" title="前往購物車">購物車</a>
+                            </li>
+                            <li class="p-05 flex-50"><a class="text-onyx" href="index.html#newsletter"
+                                    title="前往好評分享">好評分享</a>
+                            </li>
+                            <li class="p-05 flex-50"><a class="text-onyx" href="#" title="前往聯絡我們">聯絡我們</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div><!--flex-xl-33-->
+              <!-- 聯絡資訊 -->
+              <div class="flex-xl-33 flex-md-50 flex-100">
+                <div class="footer-title mb-1 text-dark-2">聯絡資訊</div>
+                <ul class="contant-info">
+                    <li class="mb-1 text-bondi-blue ">
+                        <span class="colon text-onyx">地址</span><br>242新北市新莊區中正路510號
+                    </li>
+                    <li class="mb-1 text-bondi-blue">
+                        <span class="colon text-onyx ">客服專線</span><br>02-2905-2000
+                    </li>
+                    <li class="mb-1 text-bondi-blue">
+                        <span class="colon text-onyx">電子信箱</span><br>gift888@company.com
+                    </li>
+                    <li class="mb-1 text-bondi-blue">
+                        <span class="colon text-onyx">營業時間</span><br>週二 - 週日 9am~9pm
+                    </li>
+                    <li class="mb-1 text-bondi-blue">
+                        <span class="colon text-onyx">店休時間</span><br>週一及每月的第三週-週日
+                    </li>
+                </ul>
+            </div><!--flex-xl-33-->
+            </div><!--row-->
+            <hr>
+            <!-- 版權宣告 -->
+            <div class="copyright-area ta-center pt-1 text-bondi-blue">
+                &COPY; 2024 禮不禮會我<br>
+                <span class="px-05">|</span>
+                此網站為版型設計，無商業用途<br>
+                <span class="px-05">|</span>
+                文字及圖檔來源於<a href="https://www.igift.tw/?srsltid=AfmBOopBiBdkLz_uPQ8cFGGkcrcnS9-F4_hRZINfongs59_hREnxqa38"
+                    class="" target="_black" title="">愛禮物</a>官網，若有侵權，請來信告知，立即刪除
+            </div>
+        </div><!--box-->
+    </footer>
+    <a href="#top" class="ps-f go-top d-inline-block  ta-center bg-light-nyanza text-white-smoke">
+        <span class="icon-arrow-up2"></span>
+    </a>
+    <!-- JS -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!--輪播圖-->
+    <script src="js/OwlCarousel2-2.3.4/dist/owl.carousel.min.js"></script>
+    <!-- 進度條 -->
+    <script src="js/LineProgressbar-master/jquery.lineProgressbar.js"></script>
+    <!-- 燈箱效果 -->
+    <script src="js/ui-main/dist/fancybox/fancybox.umd.js"></script>
+    <!-- 頁面動態 -->
+    <script src="js/WOW-master/dist/wow.min.js"></script>
+    <!-- /// -->
+    <script src="js/plus.js"></script>
+    <script>
+        //PWA APP註冊
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js')
+                .then(() => console.log('✅ Service Worker 註冊成功'))
+                .catch(err => console.error('❌ 註冊失敗', err));
+        }
+    </script>
+</body>
+
+
+</html>
